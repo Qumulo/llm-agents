@@ -219,7 +219,6 @@ Nix packages for AI coding agents and development tools. Fork of [numtide/llm-ag
 | [lean-ctx](https://github.com/yvgude/lean-ctx) | Context OS for AI development — compression, memory, and routing for LLM context | Apache-2.0 |
 | [memvid-cli](https://memvid.com) | AI memory CLI - crash-safe, single-file storage with semantic search | Apache-2.0 |
 | [qmd](https://github.com/tobi/qmd) | mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local | MIT |
-| [semble](https://github.com/MinishLab/semble) | Fast and accurate local code search for AI agents — CLI and MCP server | MIT |
 | [trellis](https://github.com/mindfold-ai/trellis) | An out-of-the-box engineering framework for AI coding. | AGPL-3.0-only |
 | [zat](https://github.com/bglgwyng/zat) | Code outline viewer for LLM coding agents — shows exported symbols with line numbers | GPL-3.0-only |
 
