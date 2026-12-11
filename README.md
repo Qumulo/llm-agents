@@ -92,8 +92,6 @@ Nix packages for AI coding agents and development tools. Fork of [numtide/llm-ag
 | [hermes-desktop](https://hermes-agent.nousresearch.com/) | Official native Electron desktop shell for Hermes Agent | MIT |
 | [hermes-hud](https://github.com/joeynyc/hermes-hud) | TUI consciousness monitor for Hermes Agent | MIT |
 | [hermes-one](https://github.com/fathah/hermes-desktop) | Hermes One, community desktop companion for Hermes Agent | MIT |
-| [hindsight](https://github.com/vectorize-io/hindsight) | Agent memory server that learns from past interactions | MIT |
-| [hindsight-control-plane](https://github.com/vectorize-io/hindsight) | Web UI for the Hindsight agent memory server | MIT |
 | [ironclaw](https://github.com/nearai/ironclaw) | Secure personal AI assistant that protects your data and expands its capabilities on the fly | MIT / Apache-2.0 |
 | [localgpt](https://github.com/localgpt-app/localgpt) | Local AI assistant with persistent markdown memory, autonomous tasks, and semantic search | Apache-2.0 |
 | [multica](https://github.com/multica-ai/multica) | Command-line interface for the Multica platform | unfree |
