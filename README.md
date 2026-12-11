@@ -257,7 +257,7 @@ Nix packages for AI coding agents and development tools. Fork of [numtide/llm-ag
 | [copilot-language-server](https://github.com/github/copilot-language-server-release) | GitHub Copilot Language Server - AI pair programmer LSP | MIT |
 | [ctx](https://github.com/ctxrs/ctx) | Search the coding agent history already on your machine | Apache-2.0 |
 | [executor](https://executor.sh) | MCP gateway that gives coding agents one interface to many tools | MIT |
-| [firecrawl-local](https://github.com/firecrawl/firecrawl/tree/main/apps/local) | Scrape, crawl and map websites locally from one binary, with a Firecrawl v2 A... | AGPL-3.0-only |
+| [firecrawl-local](https://github.com/firecrawl/firecrawl/tree/main/apps/local) | Scrape, crawl and map websites locally from one binary, with a Firecrawl v2 API and MCP server | AGPL-3.0-only |
 | [git-ai](https://github.com/git-ai-project/git-ai) | Git extension for tracking AI-generated code in repositories | Apache-2.0 |
 | [git-surgeon](https://github.com/raine/git-surgeon) | Git primitives for autonomous coding agents | MIT |
 | [happy-coder](https://github.com/slopus/happy) | Mobile and Web client for Codex and Claude Code, with realtime voice and encryption | MIT |
